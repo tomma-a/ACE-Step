@@ -9,8 +9,8 @@ pypinyin==0.53.0
 pytorch_lightning==2.5.1
 soundfile==0.13.1
 torch == 2.7.0
-torchaudio
-torchvision
+torchaudio ==2.7.0
+torchvision ==0.27.0
 tqdm
 transformers==4.50.0
 py3langid==0.3.0
